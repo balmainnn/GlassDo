@@ -1,0 +1,17 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Build & packaging outputs
+/dist/
+/installer/Output/
+*.exe
+*.zip
+*.pdb
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
