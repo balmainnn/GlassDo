@@ -33,6 +33,7 @@ jobs:
         with:
           generate_release_notes: true
           files: |
+            target/release/GlassDo.exe
             dist/GlassDo-v${{ steps.ver.outputs.version }}-portable-x64.zip
             dist/GlassDo-v${{ steps.ver.outputs.version }}-setup-x64.exe
             dist/SHA256SUMS.txt
